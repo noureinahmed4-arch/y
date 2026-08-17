@@ -1,0 +1,746 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #34495e;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    background: white;
+}
+
+nav a {
+    text-decoration: none;
+    color: #34495e;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    height: 310px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffb6d9,
+            #c8a2ff,
+            #8ec5ff,
+            #a7f3d0
+        );
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 18px;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.about h2,
+.favorites h2,
+.contact h2,
+.coloring h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.about ul {
+    width: 700px;
+    max-width: 90%;
+    margin: 20px auto;
+    text-align: left;
+}
+
+
+/* =========================
+   CHOCOLATE
+========================= */
+
+.chocolate-box {
+    width: 650px;
+    max-width: 90%;
+    height: 300px;
+
+    margin: 30px auto;
+
+    position: relative;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffd6e8,
+            #e2d3ff,
+            #ccecff
+        );
+
+    overflow: hidden;
+}
+
+.chocolate {
+    position: absolute;
+
+    width: 170px;
+    height: 90px;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #5b302b,
+            #9b594c
+        );
+
+    box-shadow: 0 10px 15px rgba(0,0,0,.2);
+}
+
+.chocolate-one {
+    top: 60px;
+    left: 220px;
+    transform: rotate(-8deg);
+}
+
+.chocolate-two {
+    top: 115px;
+    left: 270px;
+    transform: rotate(8deg);
+}
+
+.chocolate-three {
+    top: 155px;
+    left: 190px;
+    transform: rotate(-13deg);
+}
+
+
+/* =========================
+   MOVE
+========================= */
+
+.moves {
+    padding: 50px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    background: white;
+}
+
+.move {
+    width: 150px;
+    height: 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 20px;
+
+    font-weight: bold;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffb6d9,
+            #c8a2ff
+        );
+
+    color: white;
+}
+
+.move-down {
+    animation: moveDown 2s infinite alternate;
+}
+
+.move-up {
+    animation: moveUp 2s infinite alternate;
+}
+
+.move-left {
+    animation: moveLeft 2s infinite alternate;
+}
+
+.move-right {
+    animation: moveRight 2s infinite alternate;
+}
+
+@keyframes moveDown {
+    to {
+        transform: translateY(20px);
+    }
+}
+
+@keyframes moveUp {
+    to {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes moveLeft {
+    to {
+        transform: translateX(-20px);
+    }
+}
+
+@keyframes moveRight {
+    to {
+        transform: translateX(20px);
+    }
+}
+
+
+/* =========================
+   CUPCAKES
+========================= */
+
+.cupcakes {
+    min-height: 220px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 35px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffd9ea,
+            #e0d3ff,
+            #ccecff
+        );
+}
+
+.cupcake {
+    width: 100px;
+    height: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 55px;
+
+    border-radius: 25px;
+
+    background: white;
+
+    animation: moveUp 2s infinite alternate;
+}
+
+.star {
+    font-size: 65px;
+
+    color: #ffd65c;
+
+    text-shadow:
+        0 0 10px white,
+        0 0 25px #ffd65c;
+}
+
+
+/* =========================
+   FAVORITES
+========================= */
+
+.favorites {
+    padding: 60px 20px;
+
+    text-align: center;
+
+    background: white;
+}
+
+.favorite-card {
+    width: 450px;
+    max-width: 90%;
+
+    margin: auto;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.1);
+}
+
+.cookie {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    padding: 60px 20px;
+
+    text-align: center;
+}
+
+.contact-box {
+    width: 350px;
+    max-width: 90%;
+
+    margin: auto;
+
+    padding: 25px;
+
+    text-align: left;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.1);
+}
+
+.contact-box label {
+    display: block;
+
+    margin: 12px 0 6px;
+
+    font-size: 13px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 5px;
+
+    outline: none;
+}
+
+.contact-box textarea {
+    height: 80px;
+    resize: none;
+}
+
+.contact-box button {
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #ff62ad;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   COLORING / MOON
+========================= */
+
+.coloring {
+    padding: 60px 20px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f8,
+            #eee8ff,
+            #e4f5ff
+        );
+}
+
+.sky {
+    width: 850px;
+    max-width: 95%;
+
+    height: 500px;
+
+    margin: auto;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 30px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #5d5a9b,
+            #29285e 60%,
+            #15183d
+        );
+}
+
+
+/* =========================
+   STARS
+========================= */
+
+.sky-star {
+    position: absolute;
+
+    color: white;
+
+    font-size: 28px;
+
+    text-shadow:
+        0 0 8px white,
+        0 0 20px #cbd3ff;
+
+    animation: sparkle 1.5s infinite alternate;
+}
+
+.star-one {
+    top: 60px;
+    left: 12%;
+}
+
+.star-two {
+    top: 120px;
+    right: 15%;
+}
+
+.star-three {
+    top: 220px;
+    left: 8%;
+}
+
+.star-four {
+    bottom: 80px;
+    right: 12%;
+}
+
+@keyframes sparkle {
+    from {
+        opacity: .4;
+        transform: scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+
+/* =========================
+   MOON
+========================= */
+
+.moon {
+    width: 300px;
+    height: 300px;
+
+    position: absolute;
+
+    top: 65px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background: #fff1a6;
+
+    box-shadow:
+        0 0 15px white,
+        0 0 35px #ffe982,
+        0 0 70px rgba(255,233,130,.7);
+}
+
+.moon-cover {
+    width: 285px;
+    height: 285px;
+
+    position: absolute;
+
+    top: -15px;
+    left: 70px;
+
+    border-radius: 50%;
+
+    background: #3d3974;
+}
+
+
+/* =========================
+   GIRL
+========================= */
+
+.girl {
+    position: absolute;
+
+    width: 150px;
+    height: 300px;
+
+    top: 180px;
+    left: calc(50% - 150px);
+
+    z-index: 5;
+}
+
+.hair {
+    width: 100px;
+    height: 115px;
+
+    position: absolute;
+
+    left: 25px;
+
+    border-radius: 55px;
+
+    background: #57336c;
+}
+
+.head {
+    width: 82px;
+    height: 95px;
+
+    position: absolute;
+
+    top: 10px;
+    left: 34px;
+
+    border-radius: 50%;
+
+    background: #ffd7bd;
+}
+
+.eye {
+    width: 8px;
+    height: 11px;
+
+    position: absolute;
+
+    top: 38px;
+
+    border-radius: 50%;
+
+    background: #38243e;
+}
+
+.eye-one {
+    left: 20px;
+}
+
+.eye-two {
+    right: 20px;
+}
+
+.mouth {
+    width: 20px;
+    height: 10px;
+
+    position: absolute;
+
+    left: 31px;
+    top: 60px;
+
+    border-bottom: 3px solid #b65d73;
+
+    border-radius: 50%;
+}
+
+.dress {
+    width: 120px;
+    height: 150px;
+
+    position: absolute;
+
+    top: 100px;
+    left: 15px;
+
+    border-radius: 45px 45px 25px 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffb6d9,
+            #c8a2ff
+        );
+}
+
+
+/* إيد ماسكة الهلال */
+
+.arm {
+    width: 90px;
+    height: 18px;
+
+    position: absolute;
+
+    top: 120px;
+    left: -55px;
+
+    border-radius: 20px;
+
+    background: #ffd7bd;
+
+    transform: rotate(-38deg);
+}
+
+.hand {
+    width: 23px;
+    height: 23px;
+
+    position: absolute;
+
+    top: 80px;
+    left: -83px;
+
+    border-radius: 50%;
+
+    background: #ffd7bd;
+}
+
+
+/* =========================
+   LANTERN
+========================= */
+
+.lantern {
+    position: absolute;
+
+    right: 13%;
+    bottom: 60px;
+}
+
+.lantern-handle {
+    width: 35px;
+    height: 25px;
+
+    margin: auto;
+
+    border: 5px solid #ffd76e;
+
+    border-bottom: none;
+
+    border-radius: 20px 20px 0 0;
+}
+
+.lantern-body {
+    width: 75px;
+    height: 95px;
+
+    position: relative;
+
+    border: 5px solid #ffd76e;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #c95d9d,
+            #f19ac1,
+            #c95d9d
+        );
+
+    box-shadow:
+        0 0 15px #ffd76e;
+}
+
+.lantern-light {
+    width: 28px;
+    height: 42px;
+
+    position: absolute;
+
+    top: 22px;
+    left: 18px;
+
+    border-radius: 50%;
+
+    background: #fff5ad;
+
+    box-shadow:
+        0 0 15px #fff5ad,
+        0 0 30px #ffd76e;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 12px;
+
+    text-align: center;
+
+    background: #34495e;
+
+    color: white;
+
+    font-size: 12px;
+}
